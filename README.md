@@ -4,9 +4,7 @@ Perfect — here’s a **tweaked and visually appealing version** of your `READM
 
 # 💍 The Wedding Shades
 
-<p align="center">
-  <img src="https://github.com/your-username/the-wedding-shades/assets/banner.png" alt="The Wedding Shades Banner" width="80%">
-</p>
+
 
 > **Capture emotions. Create memories. Cherish forever.**
 > A modern and elegant web experience that connects clients with **The Wedding Shades** — a creative wedding photography brand dedicated to turning beautiful moments into timeless art.
@@ -76,7 +74,3 @@ Let’s create something unforgettable together! 🌸
 🌐 **Website:**
 📱 **Instagram:** 
 
----
-
-1. Add a **screenshot/gallery section** (to showcase work or the website preview), or
-2. Include a **"Contributing" + "License"** section (if you want it developer-friendly for open source)?
